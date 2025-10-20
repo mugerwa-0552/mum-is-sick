@@ -1,2 +1,1 @@
-# mum-is-sick
-my first project 
+yoo..this is my first time 
